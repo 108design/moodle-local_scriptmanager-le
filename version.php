@@ -16,7 +16,7 @@
 // with this distribution. See LICENSE.md for the full terms.
 defined('MOODLE_INTERNAL') || die();
 $plugin->component = 'local_scriptmanager';
-$plugin->version = 2026010116;
+$plugin->version = 2026010117;
 $plugin->requires = 2024100700; // Moodle 4.5.
 $plugin->maturity = MATURITY_BETA;
-$plugin->release = '0.7.10-beta';
+$plugin->release = '0.7.11-beta';

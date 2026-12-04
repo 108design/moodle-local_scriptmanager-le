@@ -9,7 +9,6 @@
  */
 
 // Copyright (C) 2026 Andreas Giesen <andreas@108design.com>. See LICENSE.md.
-
 $string['actionbarmore'] = 'Weitere Aktionen';
 $string['activatescript'] = 'Skript aktivieren';
 $string['allowfrontpage'] = 'Auch auf Frontpage-Seiten ausführen';
@@ -24,7 +23,7 @@ $string['fixedprofile'] = 'Aktive veröffentlichte Skripte laufen auf normalen M
 $string['loadrevisionineditor'] = 'Revision im Editor laden';
 $string['managerdateformat'] = '%d. %b %Y, %H:%M';
 $string['managescripts'] = 'Skriptmanager';
-$string['moduleinactive'] = 'Dieser Manager ist inaktiv. {$a} verwaltet die vorhandene Skriptkonfiguration.';
+$string['moduleinactive'] = 'Der Skriptmanager ist hier nicht aktiv. Für die Skriptverwaltung ist {$a} zuständig.';
 $string['moduleopenowner'] = '{$a} öffnen';
 $string['moduleownershipconflict'] = 'Für die Skriptkonfiguration bestehen widersprüchliche Zuständigkeiten. Prüfen Sie die vorhandene Zuordnung; sie wechselt nicht automatisch.';
 $string['noscripts'] = 'Es wurden noch keine verwalteten Skripte erstellt.';
@@ -48,7 +47,7 @@ $string['pagehelp_scriptrevisions'] = 'Versionen, Vergleich und Wiederherstellun
 $string['pagehelp_scriptrevisions_article'] = '<p>Veröffentlichte Fassungen speichern Code, Notiz, Autor/in und Zeitpunkt. Vergleichen Sie zwei Versionen oder sehen Sie ihren Quelltext an. „Wiederherstellen“ ersetzt den aktuellen Entwurf durch den gewählten Code. Prüfen Sie ihn und veröffentlichen Sie ihn erneut bewusst; der Live-Stand wechselt beim Wiederherstellen nicht. Auswirkungen früher ausgeführten Codes werden dadurch nicht rückgängig gemacht.</p>';
 $string['pagehelp_scriptrevisions_help'] = 'Veröffentlichte Fassungen speichern Code, Notiz, Autor/in und Zeitpunkt.';
 $string['pagehelp_scripts_title'] = 'Script Manager: Hilfe';
-$string['pluginname'] = 'Script Manager';
+$string['pluginname'] = 'Skriptmanager';
 $string['privacy:metadata:code'] = 'Vertrauenswürdiger JavaScript-Code';
 $string['privacy:metadata:description'] = 'Beschreibung';
 $string['privacy:metadata:name'] = 'Name';
@@ -87,7 +86,7 @@ $string['scriptdraftsaved'] = 'Der Skriptentwurf wurde gespeichert.';
 $string['scriptenabled'] = 'Aktiviert';
 $string['scriptidentifier'] = 'Kennung';
 $string['scriptidentifierexists'] = 'Diese Skriptkennung wird bereits verwendet.';
-$string['scriptmanager:manage'] = 'Vertrauenswürdige JavaScript-Snippets verwalten';
+$string['scriptmanager:manage'] = 'Vertrauenswürdiges JavaScript verwalten';
 $string['scriptmanagernotice'] = 'Skripte sind vertrauenswürdiger Administrationscode. Speichern Sie einen Entwurf und veröffentlichen Sie ihn bewusst. Der Aktivstatus steuert künftige Auslieferungen; bereits ausgeführter oder gecachter Code wird dadurch nicht widerrufen.';
 $string['scriptname'] = 'Skriptname';
 $string['scriptname_help'] = 'Ein verständlicher Name für die Skriptliste. Die Auswahl erfolgt alphabetisch nach diesem Namen.';

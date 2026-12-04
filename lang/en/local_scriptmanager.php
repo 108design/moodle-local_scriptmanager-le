@@ -9,7 +9,6 @@
  */
 
 // Copyright (C) 2026 Andreas Giesen <andreas@108design.com>. See LICENSE.md.
-
 $string['actionbarmore'] = 'More actions';
 $string['activatescript'] = 'Activate script';
 $string['allowfrontpage'] = 'Also run on Frontpage pages';
@@ -24,7 +23,7 @@ $string['fixedprofile'] = 'Enabled, published scripts run on normal Moodle pages
 $string['loadrevisionineditor'] = 'Load revision in editor';
 $string['managerdateformat'] = '%d %b %Y, %H:%M';
 $string['managescripts'] = 'Script Manager';
-$string['moduleinactive'] = 'This manager is inactive. {$a} owns the existing script configuration.';
+$string['moduleinactive'] = 'Script management is inactive here. {$a} is responsible for script management.';
 $string['moduleopenowner'] = 'Open {$a}';
 $string['moduleownershipconflict'] = 'The script configuration has conflicting ownership. Review the existing assignment; it will not switch automatically.';
 $string['noscripts'] = 'No managed scripts have been created.';
@@ -87,7 +86,7 @@ $string['scriptdraftsaved'] = 'The script draft was saved.';
 $string['scriptenabled'] = 'Enabled';
 $string['scriptidentifier'] = 'Identifier';
 $string['scriptidentifierexists'] = 'This script identifier is already in use.';
-$string['scriptmanager:manage'] = 'Manage trusted JavaScript snippets';
+$string['scriptmanager:manage'] = 'Manage trusted JavaScript';
 $string['scriptmanagernotice'] = 'Scripts run as trusted administrator code. Save a draft, then publish it deliberately. Enablement controls future delivery; already executed or cached code is not revoked.';
 $string['scriptname'] = 'Script name';
 $string['scriptname_help'] = 'A descriptive name shown in the script list. Scripts are selected alphabetically by this name.';
